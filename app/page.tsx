@@ -60,7 +60,7 @@ export default function Home() {
             <h2>{latest.title}</h2>
             <p>{latest.excerpt}</p>
             <a className="read-link" href={`/posts/${latest.slug}`}>
-              Read the post <ArrowIcon />
+              Read the post <span className="arrow-text">›</span>
             </a>
           </div>
         </article>
@@ -81,7 +81,7 @@ export default function Home() {
                 </div>
                 <h3>{post.title}</h3>
                 <p>{post.excerpt}</p>
-                <a className="read-link" href={`/posts/${post.slug}`}>Read the post <ArrowIcon /></a>
+                <a className="read-link" href={`/posts/${post.slug}`}>Read the post <span className="arrow-text">›</span></a>
               </div>
             </article>
           ))}
